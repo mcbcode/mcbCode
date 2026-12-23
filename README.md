@@ -2,7 +2,7 @@
 
 <img src="https://mcbcode.com/img/readme_banner.png">
 
-[![mozern trust badge](https://mozern.com/widget/mcbcode.svg?theme=light)](https://mozern.com/mcbcode) [![mozern ratings](https://mozern.com/widget/mcbcode.svg?theme=light&kind=ratings)](https://mozern.com/mcbcode#ratings)
+[![mozern trust badge](https://api.mozern.com/widget/mcbcode.svg?theme=light)](https://mozern.com/mcbcode) [![mozern ratings](https://api.mozern.com/widget/mcbcode.svg?theme=light&kind=ratings)](https://mozern.com/mcbcode#ratings)
 
 **mcbCode** is a development platform for creating Minecraft: Bedrock Edition content.
 
